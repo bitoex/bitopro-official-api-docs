@@ -56,7 +56,7 @@ def websocket_handler(message:str):
 
 # run pip install websocket_client before executing script
 if __name__ == "__main__":
-    symbols_list = {"eth_btc": 5, "BTC_TWD": 1, "ETH_TWD": 20, "BITO_ETH": 1}
+    symbols_list = {"eth_btc": 5, "BTC_TWD": 1, "ETH_TWD": 20, "BITO_USDT": 1}
     bito_websocket_user_balance = BitoproOrderbookWs(symbols_list, websocket_handler)
     bito_websocket_user_balance.init_websocket()
     bito_websocket_user_balance.start()

@@ -14,19 +14,19 @@ Get a list of pairs available for trade.
 {
   "data": [
     {
-      "pair": "mv_twd",
-      "base": "mv",
+      "pair": "btc_twd",
+      "base": "btc",
       "quote": "twd",
       "basePrecision": "8",
-      "quotePrecision": "3",
-      "minLimitBaseAmount": "0.01",
-      "maxLimitBaseAmount": "100000",
-      "minMarketBuyQuoteAmount": "3",
+      "quotePrecision": "0",
+      "minLimitBaseAmount": "0.0001",
+      "maxLimitBaseAmount": "100000000",
+      "minMarketBuyQuoteAmount": "190",
       "orderOpenLimit": "200",
       "maintain": false,
-      "orderBookQuotePrecision": "3",
+      "orderBookQuotePrecision": "0",
       "orderBookQuoteScaleLevel": "5",
-      "amountPrecision": "2"
+      "amountPrecision": "4"
     },
     {
       "pair": "ape_usdt",
