@@ -15,7 +15,7 @@ You can find how to create payload and signature from [authentication document](
 | X-BITOPRO-APIKEY    |         |       | string | Yes      | API Key                                                                                              |         |       |            |
 | X-BITOPRO-PAYLOAD   |         |       | string | Yes      | Payload                                                                                             |         |       |            |
 | X-BITOPRO-SIGNATURE |         |       | string | Yes      | Signature                                                                                         |         |       |            |
-|                     | pair    |       | string | Yes      | The trading pair in format {BASE}_{QUOTE}, Please follow the [link](https://www.bitopro.com/ns/fees) to check the pair list. |         |       | bito\_eth  |
+|                     | pair    |       | string | Yes      | The trading pair in format {BASE}_{QUOTE}, Please follow the [link](https://www.bitopro.com/ns/fees) to check the pair list. |         |       | bito\_usdt  |
 |                     | orderId |       | string | Yes      | The id of the order.                                                                                                      |         |       | 2959906694 |
 
 # Api Response
@@ -26,7 +26,7 @@ To get detailed order model explanation, refer to [order model explanation.](../
 ```javascript
 {
   "id": "SL-9014867155",
-  "pair": "bito_eth",
+  "pair": "bito_usdt",
   "price": "0.001",
   "avgExecutionPrice": "0",
   "action": "BUY",
@@ -40,7 +40,7 @@ To get detailed order model explanation, refer to [order model explanation.](../
   "feeSymbol": "bito",
   "bitoFee": "0",
   "total": "0",
-  "seq": "BITOETH3946175424",
+  "seq": "BITOUSDT3946175424",
   "stopPrice": "0.002",
   "condition": ">=",
   "timeInForce": "GTC",

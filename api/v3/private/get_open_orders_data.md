@@ -20,7 +20,7 @@ You can find how to create payload and signature from [authentication document](
 | X-BITOPRO-APIKEY    |      |                | string | Yes      | API Key                                                                                                                                                                                                                   |                   |                                       |               |
 | X-BITOPRO-PAYLOAD   |      |                | string | Yes      | Payload                                                                                                                                                                                                                  |                   |                                       |               |
 | X-BITOPRO-SIGNATURE |      |                | string | Yes      | Signature                                                                                                                                                                                                              |                   |                                       |               |
-|                     |  |  pair  | string | No      | The trading pair in format ${BASE}\_${QUOTE}, Please follow the [link](https://www.bitopro.com/ns/fees) to check the pair list. Response all pair orders if pair is empty.                                                                                                                    |                   |                                       | bito\_eth     |
+|                     |  |  pair  | string | No      | The trading pair in format ${BASE}\_${QUOTE}, Please follow the [link](https://www.bitopro.com/ns/fees) to check the pair list. Response all pair orders if pair is empty.                                                                                                                    |                   |                                       | bito\_usdt     |
 
 # Api Response
 
@@ -39,10 +39,10 @@ To get detailed order model explanation, refer to [order model explanation.](../
       "feeSymbol": "bito",
       "id": "SL-1133804403",
       "originalAmount": "1000",
-      "pair": "bito_eth",
+      "pair": "bito_usdt",
       "price": "0.05",
       "remainingAmount": "1000",
-      "seq": "BITOETH4618822599",
+      "seq": "BITOUSDT4618822599",
       "status": -1,
       "createdTimestamp": 1570591525690,
       "updatedTimestamp": 1570601523550,
@@ -60,10 +60,10 @@ To get detailed order model explanation, refer to [order model explanation.](../
       "feeSymbol": "bito",
       "id": "SL-6256946008",
       "originalAmount": "1000",
-      "pair": "bito_eth",
+      "pair": "bito_usdt",
       "price": "0.05",
       "remainingAmount": "1000",
-      "seq": "BITOETH2471338952",
+      "seq": "BITOUSDT2471338952",
       "status": -1,
       "stopPrice": "10",
       "createdTimestamp": 1570591525690,

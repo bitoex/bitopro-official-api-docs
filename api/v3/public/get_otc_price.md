@@ -3,7 +3,7 @@ Get otc currency buy and sell price
 
 # Api Request
 
-**`GET` /v3/price/otc/{currency}**
+**`GET` /price/otc/{currency}**
 
 **Parameters:**
 
@@ -19,13 +19,13 @@ Get otc currency buy and sell price
     "currency": "btc",
     "buySwapQuotation": {
         "twd": {
-            "pricingCurrency": "TWD",
+            "pricingCurrency": "twd",
             "exchangeRate": "1130752.513945"
         }
     },
     "sellSwapQuotation": {
         "twd": {
-            "pricingCurrency": "TWD",
+            "pricingCurrency": "twd",
             "exchangeRate": "1107699.219"
         }
     }

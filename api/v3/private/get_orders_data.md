@@ -17,7 +17,7 @@ You can find how to create payload and signature from [authentication document](
 | X-BITOPRO-APIKEY    |      |                | string | Yes      | API Key                                                                                                                                                                                                                   |                   |                                       |               |
 | X-BITOPRO-PAYLOAD   |      |                | string | Yes      | Payload                                                                                                                                                                                                                  |                   |                                       |               |
 | X-BITOPRO-SIGNATURE |      |                | string | Yes      | Signature                                                                                                                                                                                                              |                   |                                       |               |
-|                     | pair |                | string | Yes      | The trading pair in format ${BASE}\_${QUOTE}, Please follow the [link](https://www.bitopro.com/ns/fees) to check the pair list.                                                                                                                   |                   |                                       | bito\_eth     |
+|                     | pair |                | string | Yes      | The trading pair in format ${BASE}\_${QUOTE}, Please follow the [link](https://www.bitopro.com/ns/fees) to check the pair list.                                                                                                                   |                   |                                       | bito\_usdt     |
 |                     |      | startTimestamp | int64  | No       | The start time of orders.                                                                                                                                                                                                                      | 90 days           |                                       | 1605857448852 |
 |                     |      | endTimestamp   | int64  | No       | The end time of orders.                                                                                                                                                                                                                        | current timestamp |                                       | 1605857448852 |
 |                     |      | statusKind     | string | No       | Filter order based on status kind, `OPEN` all active orders, `DONE` all finished orders, `ALL` for all. `OPEN` includes order status of -1, 0 and 1, `DONE` includes order status of 2 and 3. For order status, [see](../../../model.md#order-status-enum) | `ALL`             | `OPEN`, `DONE`, `ALL`                 | ALL           |
@@ -46,10 +46,10 @@ To get detailed order model explanation, refer to [order model explanation.](../
       "feeSymbol": "bito",
       "id": "887521192",
       "originalAmount": "1000",
-      "pair": "bito_eth",
+      "pair": "bito_usdt",
       "price": "0.005",
       "remainingAmount": "1000",
-      "seq": "BITOETH8913789893",
+      "seq": "BITOUSDT8913789893",
       "status": 0,
       "createdTimestamp": 1570591525592,
       "updatedTimestamp": 1570601523551,
@@ -68,10 +68,10 @@ To get detailed order model explanation, refer to [order model explanation.](../
       "feeSymbol": "bito",
       "id": "SL-1133804403",
       "originalAmount": "1000",
-      "pair": "bito_eth",
+      "pair": "bito_usdt",
       "price": "0.05",
       "remainingAmount": "1000",
-      "seq": "BITOETH4618822599",
+      "seq": "BITOUSDT4618822599",
       "status": -1,
       "stopPrice": "10",
       "timestamp": 1570591225827,
@@ -90,10 +90,10 @@ To get detailed order model explanation, refer to [order model explanation.](../
       "feeSymbol": "bito",
       "id": "SL-6256946008",
       "originalAmount": "1000",
-      "pair": "bito_eth",
+      "pair": "bito_usdt",
       "price": "0.05",
       "remainingAmount": "1000",
-      "seq": "BITOETH2471338952",
+      "seq": "BITOUSDT2471338952",
       "status": -1,
       "stopPrice": "10",
       "createdTimestamp": 1570591525690,
